@@ -1,0 +1,59 @@
+SHA256 5f66e7c098accf93ad18ff13c30117d523d671815ea495f91165f45bd02edb93 lean-toolchain
+SHA256 ab6b5ed0687f384506c0a043838394c433114510d56851bfab507f2ec35865a7 A128036.lean
+SHA256 347a5ff21bd712272ccdfabb5444e4f008bec06dce3d484cb338a0388391725d Generate.lean
+SHA256 fcdbb0c1803d988e5f48ca801d96c59f99cd6cbb10334b1bacb330d0347a118c Audit.lean
+SHA256 97db7842a28179aa7967c245be6ac7f2032de144fc0772f015bf76bd91e11acd PriorBridge.lean
+SHA256 0b4e86df529a822b60da8fa667cfb0830efb5d497215dfc9609dc1c2ae9f1f02 Perfect.lean
+SHA256 3b2158320d95f7bdad906487285233575768fe0849aaa2c683ab553e087d9cc2 Historical.lean
+SHA256 f70075007286196f1bd1c1c52506a42b13a0e9c307d961c0d0c49d12c6f969c9 Comparison.lean
+SHA256 88c6c60bffea98ef2b3ca9dbd8d903d9c7463d3fe198310db3f22029f95d5577 Replay.lean
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Check A128036
+'OddTernary.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTernary.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTernary.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTernary.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTernary.munoz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTernary.Pauli.full_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check Generate
+Check Audit
+'OddTernary.optimal_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.question' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check PriorBridge
+'Priority.bridge' depends on axioms: [propext, Quot.sound]
+'Priority.full_from_literature' depends on axioms: [propext, Quot.sound]
+'Priority.except_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Priority.remaining' depends on axioms: [propext, Quot.sound]
+'Priority.strong_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Priority.ordinary12_check' depends on axioms: [propext]
+'Priority.ordinary12_fails' depends on axioms: [propext]
+'Priority.simplex_distance' does not depend on any axioms
+'Priority.classical13' does not depend on any axioms
+Check Perfect
+'Perfect.sides_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perfect.sides_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perfect.buchanan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perfect.perfect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perfect.full_if_HYC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check Historical
+'Historical.witnesses' depends on axioms: [propext]
+'Historical.patch_from_2019' depends on axioms: [propext]
+'Historical.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Historical.basis' depends on axioms: [propext, Quot.sound]
+'Historical.historicalLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Historical.historicalMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Historical.fourthClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check Comparison
+'Comparison.pauli_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.from_papers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.three_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.recover_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Comparison.attained_with_old_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: 670 local declarations (503 theorems including auxiliaries), 15 runtime recursors omitted, no new axioms.
+Dependencies OK: Historical.historicalMaximum (223 local declarations, 10 required, 24 excluded).
+Dependencies OK: Historical.fourthClass (99 local declarations, 4 required, 28 excluded).
+Dependencies OK: Perfect.perfect_iff (85 local declarations, 2 required, 25 excluded).
+Dependencies OK: Comparison.reduction (117 local declarations, 3 required, 22 excluded).
+PASS
