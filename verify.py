@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse, hashlib, os, re, shutil, subprocess, sys, tempfile
 
 ROOT = Path(__file__).resolve().parent
-MODULES = ["A128036", "Generate", "Audit", "PriorBridge", "Perfect", "Historical", "Comparison"]
+MODULES = ["A128036", "Generate", "Audit", "PriorBridge", "Perfect", "Historical", "Comparison", "Extension"]
 def run():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lean", default="lean", help="Lean 4.26.0 executable (or set PATH)")

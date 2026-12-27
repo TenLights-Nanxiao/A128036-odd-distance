@@ -31,7 +31,7 @@ def main : IO Unit := do
   let mut db : Db := {}
   let mut proofs := 0
   let mut skipped := 0
-  for modName in ["A128036","Generate","Audit","PriorBridge","Perfect","Historical","Comparison"] do
+  for modName in ["A128036","Generate","Audit","PriorBridge","Perfect","Historical","Comparison","Extension"] do
     let (data, _) ← readModuleData (modName ++ ".olean")
     for ci in data.constants do
       if ci.isUnsafe || ci.isPartial then
@@ -47,7 +47,7 @@ def main : IO Unit := do
             `OddTernary.classification, `OddTernary.Pauli.full_size, `Priority.bridge, `Perfect.perfect_iff, `Perfect.buchanan,
             `Historical.historicalMaximum, `Historical.fourthClass,
             `Comparison.reduction, `Comparison.from_papers, `Comparison.recover_criterion,
-            `Comparison.attained_with_old_data] do
+            `Comparison.attained_with_old_data, `TernaryExtension.extension, `TernaryExtension.eight] do
     unless checked.contains n do throw <| IO.userError s!"not replayed: {n}"
   IO.println s!"Kernel replay OK: {db.size} local declarations ({proofs} theorems including auxiliaries), {skipped} runtime recursors omitted, no new axioms."
   let forbid := [`OddTernary.patch,`OddTernary.patchTail,`OddTernary.patch_ok,
@@ -69,5 +69,8 @@ def main : IO Unit := do
   verifyPath db `Comparison.reduction
     [`Priority.HYC,`Perfect.buchanan,`Historical.val6]
     (forbid ++ [`OddTernary.splice,`Historical.historicalLower])
+  verifyPath db `TernaryExtension.eight
+    [`TernaryExtension.extension,`Historical.val9,`Historical.witnesses]
+    (forbid ++ extra ++ [`OddTernary.splice,`Historical.patch_from_2019,`Historical.lift])
   IO.println "PASS"
 

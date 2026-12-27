@@ -6,7 +6,8 @@ SHA256 97db7842a28179aa7967c245be6ac7f2032de144fc0772f015bf76bd91e11acd PriorBri
 SHA256 0b4e86df529a822b60da8fa667cfb0830efb5d497215dfc9609dc1c2ae9f1f02 Perfect.lean
 SHA256 3b2158320d95f7bdad906487285233575768fe0849aaa2c683ab553e087d9cc2 Historical.lean
 SHA256 f70075007286196f1bd1c1c52506a42b13a0e9c307d961c0d0c49d12c6f969c9 Comparison.lean
-SHA256 88c6c60bffea98ef2b3ca9dbd8d903d9c7463d3fe198310db3f22029f95d5577 Replay.lean
+SHA256 b3776d93d07abe5c879fe70c11e4761936872026682934e7040f49f1ab2e23ed Extension.lean
+SHA256 be0581ab5812a3cbfb175c3df081d4a007d80c2f5fbe2ba261adfaf7eec29ec7 Replay.lean
 Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
 Check A128036
 'OddTernary.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -51,9 +52,13 @@ Check Comparison
 'Comparison.recover_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Comparison.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Comparison.attained_with_old_data' depends on axioms: [propext, Classical.choice, Quot.sound]
-Kernel replay OK: 670 local declarations (503 theorems including auxiliaries), 15 runtime recursors omitted, no new axioms.
+Check Extension
+'TernaryExtension.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryExtension.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay OK: 728 local declarations (550 theorems including auxiliaries), 16 runtime recursors omitted, no new axioms.
 Dependencies OK: Historical.historicalMaximum (223 local declarations, 10 required, 24 excluded).
 Dependencies OK: Historical.fourthClass (99 local declarations, 4 required, 28 excluded).
 Dependencies OK: Perfect.perfect_iff (85 local declarations, 2 required, 25 excluded).
 Dependencies OK: Comparison.reduction (117 local declarations, 3 required, 22 excluded).
+Dependencies OK: TernaryExtension.eight (90 local declarations, 3 required, 27 excluded).
 PASS

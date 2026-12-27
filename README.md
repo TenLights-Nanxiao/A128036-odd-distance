@@ -1,7 +1,7 @@
 # The exact maximum size of ternary odd-distance codes
 
 **十光南晓 · OpenAI Codex**  
-[OEIS A128036](https://oeis.org/A128036) · [Proof](Proof.md) · [Relation to earlier work](EarlierWork.md) · [Lean source](A128036.lean) · [Verification record](verification.txt)
+[OEIS A128036](https://oeis.org/A128036) · [Preprint (PDF)](A128036.pdf) · [Proof](Proof.md) · [Relation to earlier work](EarlierWork.md) · [Lean source](A128036.lean) · [Verification record](verification.txt)
 
 For $n \geq 0$, let $g(n)$ be the largest size of a set of words over $\{0,1,2\}$ of length $n$ such that every two distinct words differ in an odd number of positions. We prove
 
@@ -42,6 +42,7 @@ The script builds in a temporary directory. To select a particular compiler, pas
 | [PriorBridge.lean](PriorBridge.lean) and [Perfect.lean](Perfect.lean) | Code/cover equivalence, perfect-cover parity, a counterexample for arbitrary minimum covers, and the ternary simplex code at length 13. |
 | [Historical.lean](Historical.lean) | A second derivation from published small examples, sharing the substitution lemma. It does not use the original lower bound or main theorem. |
 | [Comparison.lean](Comparison.lean) | Separates deduction from the literature criterion from recovery of that criterion via our own proof. |
+| [Extension.lean](Extension.lean) | The general substitution with two distinguished words at full distance, and its application to Cariboni’s example. |
 | [Replay.lean](Replay.lean) | Kernel replay, axiom checks and dependency checks for the different derivations. |
 
 The optional programs below generate and test examples.
